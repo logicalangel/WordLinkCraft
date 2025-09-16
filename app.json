@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "WordLinkCraft",
+    "slug": "wordlinkcraft",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "description": "A captivating word puzzle game where you link letters to craft words and master language. Challenge yourself to find as many words as possible from a set of letters in 60 seconds!",
+    "keywords": [
+      "word",
+      "puzzle",
+      "game",
+      "letters",
+      "vocabulary",
+      "brain",
+      "challenge",
+      "educational"
+    ],
+    "primaryColor": "#4B2E83",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4B2E83"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wordlinkcraft.game",
+      "buildNumber": "1.0.0"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4B2E83"
+      },
+      "package": "com.wordlinkcraft.game",
+      "versionCode": 1,
+      "permissions": [
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    },
+    "plugins": [
+      "expo-audio"
+    ]
+  }
+}
